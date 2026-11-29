@@ -37,22 +37,22 @@ Total: **442,562** lines of code across **2412** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 42,561 · **Forks**: 4,371 · **Open issues**: 2,831 · **Contributors**: 77
+- **Stars**: 42,566 · **Forks**: 4,374 · **Open issues**: 2,832 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 87 · **Open PRs**: 143 · **Closed issues**: 1583 · **Open issues**: 1248 · **Commits**: 1925
+- **Releases**: 68 · **Merged PRs**: 87 · **Open PRs**: 144 · **Closed issues**: 1583 · **Open issues**: 1249 · **Commits**: 1925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 2 | 19 | 6 | 34 | 102 |
-| last60d | 2026-09-29 | 3 | 2 | 37 | 7 | 65 | 194 |
-| 90d | 2026-08-30 | 8 | 6 | 51 | 21 | 106 | 427 |
-| last180d | 2026-06-01 | 13 | 10 | 76 | 46 | 176 | 881 |
-| 360d | 2025-12-03 | 17 | 13 | 99 | 102 | 327 | 1156 |
-| last720d | 2024-12-08 | 23 | 45 | 131 | 332 | 947 | 1558 |
+| 30d | 2026-10-30 | 3 | 2 | 20 | 6 | 35 | 0 |
+| last60d | 2026-09-30 | 3 | 2 | 37 | 7 | 62 | 0 |
+| 90d | 2026-08-31 | 8 | 6 | 52 | 21 | 107 | 0 |
+| last180d | 2026-06-02 | 13 | 10 | 76 | 46 | 177 | 0 |
+| 360d | 2025-12-04 | 17 | 13 | 100 | 102 | 328 | 0 |
+| last720d | 2024-12-09 | 23 | 45 | 132 | 332 | 945 | 1557 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for chatbox lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:07:02Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:56Z._
