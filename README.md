@@ -33,26 +33,26 @@ Total: **442,562** lines of code across **2412** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.24.4` (2026-11-12)
-- **Last commit**: 2026-11-18
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 42,571 · **Forks**: 4,376 · **Open issues**: 2,834 · **Contributors**: 77
+- **Stars**: 42,586 · **Forks**: 4,383 · **Open issues**: 2,834 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 87 · **Open PRs**: 145 · **Closed issues**: 1583 · **Open issues**: 1251 · **Commits**: 1925
+- **Releases**: 68 · **Merged PRs**: 88 · **Open PRs**: 147 · **Closed issues**: 1583 · **Open issues**: 1251 · **Commits**: 1927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 2 | 20 | 6 | 33 | 75 |
-| last60d | 2026-10-01 | 3 | 2 | 37 | 7 | 64 | 181 |
-| 90d | 2026-09-01 | 8 | 6 | 52 | 20 | 109 | 388 |
-| last180d | 2026-06-03 | 13 | 10 | 76 | 45 | 178 | 865 |
-| 360d | 2025-12-05 | 17 | 13 | 101 | 102 | 327 | 1143 |
-| last720d | 2024-12-10 | 23 | 44 | 133 | 331 | 946 | 1557 |
+| 30d | 2026-11-01 | 3 | 3 | 22 | 5 | 34 | 76 |
+| last60d | 2026-10-02 | 3 | 3 | 39 | 7 | 65 | 182 |
+| 90d | 2026-09-02 | 7 | 7 | 53 | 19 | 110 | 389 |
+| last180d | 2026-06-04 | 13 | 11 | 78 | 44 | 178 | 866 |
+| 360d | 2025-12-06 | 17 | 14 | 102 | 102 | 327 | 1144 |
+| last720d | 2024-12-11 | 23 | 45 | 135 | 330 | 946 | 1558 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for chatbox lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:25:20Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:49:51Z._
