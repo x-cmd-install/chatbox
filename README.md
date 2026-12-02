@@ -37,22 +37,26 @@ Total: **442,562** lines of code across **2412** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 42,586 · **Forks**: 4,383 · **Open issues**: 2,834 · **Contributors**: 78
+- **Stars**: 42,604 · **Forks**: 4,389 · **Open issues**: 2,835 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 88 · **Open PRs**: 147 · **Closed issues**: 1583 · **Open issues**: 1251 · **Commits**: 1927
+- **Releases**: 68 · **Merged PRs**: 88 · **Open PRs**: 149 · **Closed issues**: 1583 · **Open issues**: 1252 · **Commits**: 1927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 3 | 22 | 5 | 34 | 76 |
-| last60d | 2026-10-02 | 3 | 3 | 39 | 7 | 65 | 182 |
-| 90d | 2026-09-02 | 7 | 7 | 53 | 19 | 110 | 389 |
-| last180d | 2026-06-04 | 13 | 11 | 78 | 44 | 178 | 866 |
-| 360d | 2025-12-06 | 17 | 14 | 102 | 102 | 327 | 1144 |
-| last720d | 2024-12-11 | 23 | 45 | 135 | 330 | 946 | 1558 |
+| 30d | 2026-11-02 | 3 | 3 | 24 | 5 | 35 | 76 |
+| last60d | 2026-10-03 | 3 | 3 | 41 | 7 | 65 | 182 |
+| 90d | 2026-09-03 | 6 | 6 | 55 | 17 | 110 | 389 |
+| last180d | 2026-06-05 | 13 | 11 | 80 | 44 | 178 | 866 |
+| 360d | 2025-12-07 | 17 | 14 | 104 | 102 | 328 | 1144 |
+| last720d | 2024-12-12 | 23 | 44 | 137 | 330 | 945 | 1558 |
+
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/chatbox). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -63,4 +67,4 @@ Install metadata for chatbox lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:49:51Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:38:52Z._
