@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.24.4"
   latestRelease: "v1.24.4"
   latestPrerelease: "Chatbox-v0.2.1"
-  collectedAt: 2026-12-01T18:49:22Z
+  collectedAt: 2026-12-02T22:38:39Z
 timeline:
   created: 2023-03-06
   lastCommit: 2026-12-01
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-12
   lastPrerelease: 2023-03-20
 popularity:
-  star: 42586
+  star: 42604
   watcher: 219
-  fork: 4383
+  fork: 4389
   release: 68
   contributor: 78
-  pullRequest: 349
-  issue: 2834
+  pullRequest: 351
+  issue: 2835
 language:
   TypeScript: 15646552
   JavaScript: 350399
@@ -35,63 +35,63 @@ language:
 totalBytes: 16096676
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 3
     mergedPR: 3
-    openPR: 22
+    openPR: 24
     closedIssue: 5
-    openIssue: 34
+    openIssue: 35
     commit: 76
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 3
     mergedPR: 3
-    openPR: 39
+    openPR: 41
     closedIssue: 7
     openIssue: 65
     commit: 182
   last90d:
-    since: 2026-09-02
-    release: 7
-    mergedPR: 7
-    openPR: 53
-    closedIssue: 19
+    since: 2026-09-03
+    release: 6
+    mergedPR: 6
+    openPR: 55
+    closedIssue: 17
     openIssue: 110
     commit: 389
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 13
     mergedPR: 11
-    openPR: 78
+    openPR: 80
     closedIssue: 44
     openIssue: 178
     commit: 866
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 17
     mergedPR: 14
-    openPR: 102
+    openPR: 104
     closedIssue: 102
-    openIssue: 327
+    openIssue: 328
     commit: 1144
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 23
-    mergedPR: 45
-    openPR: 135
+    mergedPR: 44
+    openPR: 137
     closedIssue: 330
-    openIssue: 946
+    openIssue: 945
     commit: 1558
 total:
   release: 68
   mergedPR: 88
-  openPR: 147
+  openPR: 149
   closedIssue: 1583
-  openIssue: 1251
+  openIssue: 1252
   commit: 1927
 ---
 path: /home/runner/.x-repo/github.com/chatboxai/chatbox
-collectedAt: 2026-12-01T18:49:29Z
+collectedAt: 2026-12-02T22:38:46Z
 loc:
   TypeScript:
     code: 284421
