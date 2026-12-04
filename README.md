@@ -14,12 +14,12 @@ x install chatbox
 
 ## Code insight
 
-Total: **442,562** lines of code across **2412** files in the top 5 languages.
+Total: **442,653** lines of code across **2412** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 284,421 | 11,564 | 24,455 | 1885 |
-| Tsx | 85,321 | 1,656 | 6,573 | 452 |
+| TypeScript | 284,440 | 11,565 | 24,458 | 1885 |
+| Tsx | 85,393 | 1,656 | 6,583 | 452 |
 | Json | 34,682 | 0 | 0 | 45 |
 | Yaml | 29,006 | 27 | 2,234 | 3 |
 | JavaScript | 7,337 | 221 | 460 | 27 |
@@ -33,30 +33,26 @@ Total: **442,562** lines of code across **2412** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.24.4` (2026-11-12)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 
 ## Popularity
 
-- **Stars**: 42,604 · **Forks**: 4,389 · **Open issues**: 2,835 · **Contributors**: 78
+- **Stars**: 42,617 · **Forks**: 4,393 · **Open issues**: 2,836 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 88 · **Open PRs**: 149 · **Closed issues**: 1583 · **Open issues**: 1252 · **Commits**: 1927
+- **Releases**: 68 · **Merged PRs**: 91 · **Open PRs**: 150 · **Closed issues**: 1585 · **Open issues**: 1251 · **Commits**: 1933
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 3 | 3 | 24 | 5 | 35 | 76 |
-| last60d | 2026-10-03 | 3 | 3 | 41 | 7 | 65 | 182 |
-| 90d | 2026-09-03 | 6 | 6 | 55 | 17 | 110 | 389 |
-| last180d | 2026-06-05 | 13 | 11 | 80 | 44 | 178 | 866 |
-| 360d | 2025-12-07 | 17 | 14 | 104 | 102 | 328 | 1144 |
-| last720d | 2024-12-12 | 23 | 44 | 137 | 330 | 945 | 1558 |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/chatbox). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+| 30d | 2026-11-04 | 3 | 6 | 24 | 6 | 32 | 79 |
+| last60d | 2026-10-05 | 3 | 6 | 39 | 9 | 62 | 185 |
+| 90d | 2026-09-05 | 6 | 9 | 56 | 18 | 100 | 392 |
+| last180d | 2026-06-07 | 13 | 14 | 81 | 45 | 176 | 869 |
+| 360d | 2025-12-09 | 17 | 17 | 104 | 101 | 327 | 1147 |
+| last720d | 2024-12-14 | 23 | 47 | 138 | 330 | 943 | 1562 |
 
 ## Improve this data
 
@@ -67,4 +63,4 @@ Install metadata for chatbox lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:38:52Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:32:49Z._
