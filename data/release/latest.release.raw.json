@@ -40,5 +40,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/chatboxai/chatbox/tarball/v1.24.4",
   "zipball_url": "https://api.github.com/repos/chatboxai/chatbox/zipball/v1.24.4",
-  "body": "## v1.24.4 - 2026.11.12\n\n### Downloads\n\n- [macOS (Apple Silicon)](https://download.chatboxai.app/releases/Chatbox-1.24.4-arm64.dmg)\n- [macOS (Intel)](https://download.chatboxai.app/releases/Chatbox-1.24.4.dmg)\n- [Windows (x64)](https://download.chatboxai.app/releases/Chatbox-1.24.4-Setup.exe)\n- [Linux (x64 DEB)](https://download.chatboxai.app/releases/Chatbox-1.24.4-amd64.deb)\n- [Linux (ARM64 DEB)](https://download.chatboxai.app/releases/Chatbox-1.24.4-arm64.deb)\n\n### What’s Changed\n\n1. Improved conversation scrolling and history loading, including position retention when switching branches or regenerating replies\n2. Unified the frosted glass appearance of popups and panels over chat wallpapers\n3. Improved settings card styling in dark mode\n4. Fixed downloading large SVG diagrams on mobile and added error messages\n5. Fixed file tools being enabled in some cases when they were not needed\n\n### 更新说明\n\n1. 优化对话滚动和历史消息加载，改善切换分支、重新生成回复时的位置保持\n2. 使用聊天壁纸时，弹窗和面板采用统一的毛玻璃效果\n3. 优化深色模式下设置页面的卡片样式\n4. 修复移动端下载较大 SVG 图表可能失败的问题，并增加失败提示\n5. 修复部分情况下错误启用文件工具的问题\n"
+  "body": "## v1.24.4 - 2026.11.12\n\n### Downloads\n\n- [macOS (Apple Silicon)](https://download.chatboxai.app/releases/Chatbox-1.24.4-arm64.dmg)\n- [macOS (Intel)](https://download.chatboxai.app/releases/Chatbox-1.24.4.dmg)\n- [Windows (x64)](https://download.chatboxai.app/releases/Chatbox-1.24.4-Setup.exe)\n- [Linux (x64 DEB)](https://download.chatboxai.app/releases/Chatbox-1.24.4-amd64.deb)\n- [Linux (ARM64 DEB)](https://download.chatboxai.app/releases/Chatbox-1.24.4-arm64.deb)\n\n### What’s Changed\n\n1. Improved conversation scrolling and history loading, including position retention when switching branches or regenerating replies\n2. Unified the frosted glass appearance of popups and panels over chat wallpapers\n3. Improved settings card styling in dark mode\n4. Fixed downloading large SVG diagrams on mobile and added error messages\n5. Fixed file tools being enabled in some cases when they were not needed\n\n### 更新说明\n\n1. 优化对话滚动和历史消息加载，改善切换分支、重新生成回复时的位置保持\n2. 使用聊天壁纸时，弹窗和面板采用统一的毛玻璃效果\n3. 优化深色模式下设置页面的卡片样式\n4. 修复移动端下载较大 SVG 图表可能失败的问题，并增加失败提示\n5. 修复部分情况下错误启用文件工具的问题\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/chatboxai/chatbox/releases/443194754/reactions",
+    "total_count": 3,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 1,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 1,
+    "eyes": 0
+  }
 }
