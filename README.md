@@ -14,13 +14,13 @@ x install chatbox
 
 ## Code insight
 
-Total: **498,654** lines of code across **2647** files in the top 5 languages.
+Total: **510,712** lines of code across **2666** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 322,007 | 12,588 | 27,397 | 2092 |
-| Tsx | 96,072 | 1,803 | 7,377 | 479 |
-| Json | 41,538 | 0 | 0 | 46 |
+| TypeScript | 329,969 | 12,506 | 27,919 | 2106 |
+| Tsx | 99,260 | 1,793 | 7,552 | 484 |
+| Json | 42,440 | 0 | 0 | 46 |
 | Yaml | 29,058 | 27 | 2,237 | 3 |
 | JavaScript | 7,341 | 221 | 460 | 27 |
 
@@ -32,27 +32,27 @@ Total: **498,654** lines of code across **2647** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.25.1` (2026-12-18)
-- **Last commit**: 2026-12-18
+- **Latest**: `v1.25.2` (2026-12-25)
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 42,860 · **Forks**: 4,449 · **Open issues**: 2,871 · **Contributors**: 84
+- **Stars**: 42,861 · **Forks**: 4,451 · **Open issues**: 2,872 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 70 · **Merged PRs**: 99 · **Open PRs**: 170 · **Closed issues**: 1589 · **Open issues**: 1282 · **Commits**: 2113
+- **Releases**: 71 · **Merged PRs**: 99 · **Open PRs**: 172 · **Closed issues**: 1589 · **Open issues**: 1283 · **Commits**: 2130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 6 | 36 | 2 | 45 | 82 |
-| last60d | 2026-10-26 | 5 | 14 | 50 | 11 | 72 | 266 |
-| 90d | 2026-09-26 | 5 | 14 | 68 | 15 | 105 | 393 |
-| last180d | 2026-06-28 | 13 | 22 | 98 | 47 | 191 | 957 |
-| 360d | 2025-12-30 | 19 | 25 | 124 | 100 | 346 | 1289 |
-| last720d | 2025-01-04 | 24 | 52 | 158 | 320 | 959 | 1738 |
+| 30d | 2026-11-26 | 3 | 6 | 38 | 2 | 44 | 99 |
+| last60d | 2026-10-27 | 6 | 14 | 51 | 11 | 72 | 283 |
+| 90d | 2026-09-27 | 6 | 14 | 69 | 15 | 103 | 410 |
+| last180d | 2026-06-29 | 14 | 22 | 99 | 46 | 192 | 974 |
+| 360d | 2025-12-31 | 20 | 25 | 126 | 100 | 346 | 1306 |
+| last720d | 2025-01-05 | 25 | 52 | 160 | 320 | 959 | 1755 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for chatbox lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:15:46Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:44:18Z._
