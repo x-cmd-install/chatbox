@@ -37,26 +37,22 @@ Total: **511,152** lines of code across **2669** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 42,874 · **Forks**: 4,451 · **Open issues**: 2,874 · **Contributors**: 89
+- **Stars**: 42,885 · **Forks**: 4,454 · **Open issues**: 2,876 · **Contributors**: 89
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 105 · **Open PRs**: 166 · **Closed issues**: 1593 · **Open issues**: 1281 · **Commits**: 2147
+- **Releases**: 71 · **Merged PRs**: 105 · **Open PRs**: 168 · **Closed issues**: 1593 · **Open issues**: 1283 · **Commits**: 2147
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 12 | 32 | 3 | 41 | 110 |
-| last60d | 2026-10-28 | 6 | 20 | 45 | 14 | 71 | 294 |
-| 90d | 2026-09-28 | 6 | 20 | 63 | 17 | 101 | 421 |
-| last180d | 2026-06-30 | 14 | 28 | 93 | 50 | 190 | 985 |
-| 360d | 2026-01-01 | 20 | 31 | 120 | 104 | 343 | 1317 |
-| last720d | 2025-01-06 | 25 | 58 | 154 | 324 | 957 | 1772 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/chatbox). **1** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+| 30d | 2026-11-28 | 3 | 11 | 34 | 3 | 42 | 82 |
+| last60d | 2026-10-29 | 6 | 20 | 47 | 14 | 72 | 254 |
+| 90d | 2026-09-29 | 6 | 20 | 64 | 16 | 102 | 385 |
+| last180d | 2026-07-01 | 14 | 28 | 94 | 49 | 192 | 957 |
+| 360d | 2026-01-02 | 20 | 31 | 122 | 104 | 344 | 1304 |
+| last720d | 2025-01-07 | 25 | 58 | 156 | 322 | 957 | 1771 |
 
 ## Improve this data
 
@@ -67,4 +63,4 @@ Install metadata for chatbox lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:29:58Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:53Z._
