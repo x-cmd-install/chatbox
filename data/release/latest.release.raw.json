@@ -43,8 +43,8 @@
   "body": "## v1.25.3 - 2026.12.30\n\n### Downloads\n\n- [MacOS(Apple Silicon)](https://download.chatboxai.app/releases/Chatbox-1.25.3-arm64.dmg)\n- [MacOS(Intel)](https://download.chatboxai.app/releases/Chatbox-1.25.3.dmg)\n- [Windows](https://download.chatboxai.app/releases/Chatbox-1.25.3-Setup.exe)\n- [Android](https://download.chatboxai.app/releases/chatbox-1.25.3.apk)\n- [Linux x86_64](https://download.chatboxai.app/releases/Chatbox-1.25.3-amd64.deb)\n- [Linux ARM64](https://download.chatboxai.app/releases/Chatbox-1.25.3-arm64.deb)\n\n### What’s Changed\n\n1. Schedule desktop tasks to run every few minutes, every few hours, daily, or weekly\n2. Improved automatic context compression\n3. Fixed an issue on mobile that could prevent chat history from loading or messages from being sent or received\n4. Fixed the keyboard covering the message input on some Android devices\n5. Fixed the message input staying at the wrong height after rotating back to portrait on mobile\n6. Fixed missing text after multiline math formulas\n7. Fixed requests failing with some newer Claude models\n8. Fixed a chat error when switching to another model after Gemini used a tool\n9. Fixed missing embedding models when fetching model lists from Gemini and OpenRouter\n10. Fixed incomplete tool lists for some MCP servers\n\n### 更新说明\n\n1. 桌面端新增定时任务，可按分钟、小时、天或周自动运行\n2. 优化自动压缩机制\n3. 修复手机端偶尔无法加载历史对话或收发消息的问题\n4. 修复部分 Android 设备上键盘遮挡输入框的问题\n5. 修复手机从横屏切回竖屏后输入框高度异常的问题\n6. 修复多行数学公式后的正文可能不显示的问题\n7. 修复使用部分新版 Claude 模型时请求失败的问题\n8. 修复使用 Gemini 调用工具后切换到其他模型可能无法继续对话的问题\n9. 修复获取 Gemini 和 OpenRouter 模型列表时可能遗漏嵌入模型的问题\n10. 修复部分 MCP 服务器的工具列表显示不全的问题\n",
   "reactions": {
     "url": "https://api.github.com/repos/chatboxai/chatbox/releases/503973423/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 2,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
